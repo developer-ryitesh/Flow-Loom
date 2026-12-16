@@ -6,7 +6,7 @@
          "src": "build/app/app.js",
          "use": "@vercel/node",
          "config": {
-            "includeFiles": "build/view/**"
+            "includeFiles": "build/views/**"
          }
       }
    ],
