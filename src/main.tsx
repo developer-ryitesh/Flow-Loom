@@ -10,7 +10,7 @@ import { Snackbar } from "./shared/components";
 createRoot(document.getElementById("root")!).render(
    <StoreProvider>
       <BrowserRouter>
-         <App />
+         <App /> 
          <Snackbar position="top-center" />
       </BrowserRouter>
    </StoreProvider>,
